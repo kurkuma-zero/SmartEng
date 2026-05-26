@@ -1,25 +1,41 @@
-{
-  "name": "smarteng-mvp",
-  "private": true,
-  "version": "0.1.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
-  "dependencies": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-router-dom": "^6.20.0",
-    "jspdf": "^2.5.1",
-    "jspdf-autotable": "^3.8.1",
-    "lucide-react": "^0.294.0"
-  },
-  "devDependencies": {
-    "@types/react": "^18.2.43",
-    "@types/react-dom": "^18.2.17",
-    "@vitejs/plugin-react": "^4.2.1",
-    "vite": "^5.0.8"
-  }
-}
+# SmartEng MVP
+
+AI-ассистент для инженеров — минимальная версия продукта.
+
+## Возможности MVP
+
+- **Регистрация / Вход** — создание аккаунта и авторизация
+- **Проекты** — создание проектов с выбором типа (строительство, машиностроение, энергетика)
+- **Загрузка PDF/DWG** — загрузка технической документации
+- **AI-анализ** — автоматический анализ загруженных файлов (демо-режим)
+- **Чат с ИИ** — диалог с ассистентом по инженерным вопросам
+- **PDF-отчёт** — просмотр результатов анализа
+- **Экспорт** — скачивание отчёта в PDF
+
+## Запуск
+
+```bash
+cd smarteng-mvp
+npm install
+npm run dev
+```
+
+Откройте http://localhost:5173
+
+## Сборка
+
+```bash
+npm run build
+```
+
+## Структура
+
+```
+src/
+├── components/     # Layout, ChatPanel
+├── pages/          # Login, Register, Dashboard, Project
+├── utils/          # storage, pdfExport
+└── App.jsx
+```
+
+Данные сохраняются в localStorage (без бэкенда).
